@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Michal Forman · Software Developer</title>
+  <meta name="description" content="Michal Forman is a software developer and Matfyz student in Prague. I build automation that runs real things: an autonomous investing engine, a poker PWA, and the systems behind my 3D printing business.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700&family=Archivo+Black&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="#top" class="monogram">MF</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="michal-forman-cv.pdf" download>CV ↓</a>
+    </nav>
+    <a class="nav-cta" href="https://github.com/Michal-Forman" target="_blank" rel="noopener">GitHub ↗</a>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="hero-kicker">Software developer</p>
+        <h1>
+          Michal<br>
+          <span class="accent">Forman</span>
+        </h1>
+        <p class="hero-sub">
+          Software developer and student at <strong>Matfyz</strong> (Charles University).
+          I build web and native apps, and I'm drawn to data analysis and finance,
+          so I try to work them into my projects where it makes sense.
+        </p>
+        <div class="hero-meta">
+          <span class="chip">Development</span>
+          <span class="chip">Automation</span>
+          <span class="chip">Data analysis</span>
+        </div>
+      </div>
+      <div class="hero-portrait">
+        <img src="me.jpg" alt="Michal Forman" width="800" height="1000">
+        <span class="hero-portrait-tag">Prague, CZ</span>
+      </div>
+    </section>
+
+    <!-- ===== Currently ===== -->
+    <aside class="currently" aria-label="Currently">
+      <span class="currently-label">Now</span>
+      <span>Studying CS at Matfyz, Charles University</span>
+      <span>Running a 3D printing business, mostly automated</span>
+      <span>auto-invest running daily, unattended</span>
+    </aside>
+
+    <!-- ===== Work ===== -->
+    <section id="work" class="work">
+      <h2 class="section-title">Selected work</h2>
+
+      <!-- 01 · auto-invest -->
+      <article class="project project--flagship">
+        <div class="project-head">
+          <span class="project-num">01</span>
+          <h3>auto-invest</h3>
+          <a class="project-link" href="https://github.com/Michal-Forman/auto-invest" target="_blank" rel="noopener">Repo ↗</a>
+        </div>
+        <p class="project-lead">
+          A self-operating investment engine. It runs every day without me:
+          dollar-cost averaging across ETFs, stocks and Bitcoin on two exchanges
+          (Trading212 and Coinmate), with allocation weights that scale up the
+          further an instrument sits below its all-time high.
+        </p>
+        <ul class="project-points">
+          <li>Places real orders via HMAC-signed REST clients, then reconciles fills, fees and exchange rates</li>
+          <li>Every transaction audited in Supabase; monthly email reports with anomaly detection and Czech payment QR codes</li>
+          <li>Withdraws BTC to self-custody automatically once holdings pass a threshold</li>
+        </ul>
+        <div class="project-stats">
+          <div class="stat"><span class="stat-value">378</span><span class="stat-label">tests</span></div>
+          <div class="stat"><span class="stat-value">2</span><span class="stat-label">exchanges</span></div>
+          <div class="stat"><span class="stat-value">Daily</span><span class="stat-label">autonomous runs</span></div>
+        </div>
+        <div class="project-tags">
+          <span>Python</span><span>Supabase</span><span>GitHub Actions</span><span>pytest</span>
+        </div>
+      </article>
+
+      <!-- 02 · poker -->
+      <article class="project">
+        <div class="project-head">
+          <span class="project-num">02</span>
+          <h3>poker</h3>
+          <a class="project-link" href="https://github.com/Michal-Forman/poker" target="_blank" rel="noopener">Repo ↗</a>
+        </div>
+        <p class="project-lead">
+          An offline-first PWA that replaces physical poker chips. The phone lies
+          flat on the table and handles the whole Texas Hold&rsquo;em betting flow
+          (blinds, dealer rotation, raises, split pots) while you play with real cards.
+          No backend, no account: all state lives on the device.
+        </p>
+        <div class="project-tags">
+          <span>React 18</span><span>TypeScript</span><span>Zustand</span><span>Vite PWA</span>
+        </div>
+      </article>
+
+      <!-- 03 · 3D printing automation -->
+      <article class="project">
+        <div class="project-head">
+          <span class="project-num">03</span>
+          <h3>3D printing business automation</h3>
+          <span class="project-link project-link--static">Closed source</span>
+        </div>
+        <p class="project-lead">
+          I run a 3D printing business, and I&rsquo;ve automated most of it.
+          Internal tools that take a job from order to finished part with almost no
+          manual steps in between:
+        </p>
+        <ul class="project-points">
+          <li><strong>Order to print:</strong> a new order comes in from Shopify and the printers automatically start producing the right parts</li>
+          <li><strong>Invoicing:</strong> receipts and invoices generated and sent on their own</li>
+        </ul>
+        <div class="project-tags">
+          <span>Python</span><span>MQTT</span><span>PostgreSQL</span><span>Shopify API</span>
+        </div>
+      </article>
+    </section>
+
+    <!-- ===== Experience ===== -->
+    <section id="experience" class="experience">
+      <h2 class="section-title">Experience</h2>
+
+      <div class="xp-item">
+        <span class="xp-date">Sep 2023 to now</span>
+        <div class="xp-body">
+          <h3>Baker&rsquo;s Paradise <span class="xp-role">· CTO &amp; Co-Founder</span></h3>
+          <p>
+            One of the largest 3D-printed cookie cutter e-shops in Europe, shipping
+            across the EU. I lead engineering (the internal apps and automation the
+            business runs on) and stay hands-on across operations, marketing,
+            customer relations and product development (see project 03).
+          </p>
+        </div>
+      </div>
+
+      <div class="xp-item">
+        <span class="xp-date">Jul to Aug 2025</span>
+        <div class="xp-body">
+          <h3>Flowstate <span class="xp-role">· Software Developer</span></h3>
+          <p>
+            Built a client website as part of a team of developers.
+            WordPress, PHP, jQuery.
+          </p>
+        </div>
+      </div>
+
+      <div class="xp-item">
+        <span class="xp-date">Jan to May 2025</span>
+        <div class="xp-body">
+          <h3>Gymnázium Jana Palacha <span class="xp-role">· UX Designer</span></h3>
+          <p>
+            Part of the team that designed the user experience for the school&rsquo;s
+            new website. Interactive prototyping in Figma.
+          </p>
+        </div>
+      </div>
+
+      <div class="xp-item">
+        <span class="xp-date">Dec 2023</span>
+        <div class="xp-body">
+          <h3>University of Göttingen <span class="xp-role">· Software Developer, intern</span></h3>
+          <p>
+            Two-week internship building an application for data display and
+            manipulation. Python, PyQt5.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section id="about" class="about">
+      <h2 class="section-title">About</h2>
+      <p class="about-text">
+        I started building for the web on my own and kept going. Now I study
+        computer science at Matfyz and build web and native apps, often with some
+        automation or data work behind them.
+      </p>
+      <div class="about-facts">
+        <div class="fact">
+          <h3>Study</h3>
+          <p>Computer science at the Faculty of Mathematics and Physics, Charles University.</p>
+        </div>
+        <div class="fact">
+          <h3>Started early</h3>
+          <p>I picked up programming and web development in high school through online web courses.</p>
+        </div>
+        <div class="fact">
+          <h3>3D printing business</h3>
+          <p>I co-founded it and lead its engineering. It also runs the automation I build.</p>
+        </div>
+        <div class="fact">
+          <h3>Interests</h3>
+          <p>Web and native apps, data analysis, finance and investing.</p>
+        </div>
+        <div class="fact fact--stack">
+          <h3>Stack</h3>
+          <p><strong>Languages</strong> TypeScript / JavaScript · Python · SQL · Java · Swift</p>
+          <p><strong>Frameworks</strong> React · Next.js · Angular · Node · SwiftUI</p>
+          <p><strong>Tools</strong> PostgreSQL · Supabase · Tailwind · Git · Vercel · AWS · Figma</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section id="contact" class="contact">
+      <h2 class="section-title">Contact</h2>
+      <p class="contact-note">
+        Open to internships, part-time roles and freelance work.
+      </p>
+      <a class="contact-email" href="mailto:michal.forman@proton.me">michal.forman@proton.me</a>
+      <div class="contact-links">
+        <a class="contact-cv" href="michal-forman-cv.pdf" download>Download CV ↓</a>
+        <a href="https://github.com/Michal-Forman" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/michal-forman/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <span>© <span id="year">2026</span> Michal Forman</span>
+    <span>Prague, Czechia</span>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
